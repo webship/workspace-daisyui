@@ -1,0 +1,14 @@
+{
+  "--add-steps daisyui` adds the pack beside the platform's own. The pack": "--add-steps daisyui` يضيف الحزمة إلى جانب حزمة المنصة نفسها. الحزمة",
+  "--install` from a sites folder": "--install` من مجلد مواقع",
+  ", checkboxes, radios,": "، ومربعات الاختيار، وأزرار الاختيار،",
+  ".ddev.site; `--daisyui 4` serves the same pages on": ".ddev.site؛ و`--daisyui 4` يقدّم الصفحات نفسها على",
+  "), and the pack's steps drive those controls and check what a person sees.": ")، وخطوات الحزمة تتحكم بتلك العناصر وتتحقق مما يراه الشخص.",
+  "@webship-js/daisyui-steps in a container, with `bash cmd-daisyui-project.sh": "@webship-js/daisyui-steps في حاوية، بالأمر `bash cmd-daisyui-project.sh",
+  "` sets up webship-js with the step pack on such a site; on any other project built with": "` يُعدّ webship-js مع حزمة الخطوات على موقع كهذا؛ وعلى أي مشروع آخر مبني بـ",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "accordions, tabs, alerts, form states, loading, themes) at https://": "الأكورديونات والتبويبات والتنبيهات وحالات النماذج والتحميل والسمات) على https://",
+  "daisyUI ships no JavaScript: its components are built on the browser's own controls (": "لا يأتي daisyUI بأي JavaScript: مكوّناته مبنية على عناصر التحكم الخاصة بالمتصفح (",
+  "daisyUI, `bash cmd-tools-testing.sh": "daisyUI، `bash cmd-tools-testing.sh",
+  "daisyUI": "daisyUI"
+}
