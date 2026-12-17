@@ -2,6 +2,10 @@
 
 # @webship.co/workspace-daisyui
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-daisyui) · [GitHub](https://github.com/webship/workspace-daisyui) · [Issues](https://github.com/webship/workspace-daisyui/issues) · [Releases](https://github.com/webship/workspace-daisyui/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/daisyui) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 daisyUI for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that serves the
 components demo site of the [daisyUI step pack](https://github.com/webship/daisyui-steps) in a container (a page for
 every component, with daisyUI's own built style sheet, on daisyUI 5 or 4), the step pack wired into the testing setup
@@ -20,7 +24,7 @@ static site is listed under [What is different from a platform](#what-is-differe
 
 The plugin is made from the daisyUI plugin, [`@webship.co/workspace-daisyui`](https://github.com/webship/workspace-daisyui).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -29,6 +33,8 @@ bash core/scripts/plugins.sh --activate daisyui --with-needs    # plugins.daisyu
 bash core/scripts/plugins.sh --install daisyui                  # the builder, functions, args, AI items
 bash core/scripts/plugins.sh --configure daisyui                # nothing to configure: it has no settings of its own
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require daisyui --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -109,6 +115,10 @@ measured while the step pack's whole suite ran against it:
 | Docker Compose, Podman, Kubernetes | mail (the stack's mail catcher; a static site sends none) | 128m | 41 MiB on Docker, 33 MiB on Podman, 33 MiB on Kubernetes (kind) |
 
 A `memory:` in `core/config/plugin.daisyui.settings.yml` (`web=512m`, say) wins over these.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## The commands
 
